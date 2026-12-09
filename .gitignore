@@ -1,0 +1,7 @@
+# Created by venv; see https://docs.python.org/3/library/venv.html
+.env            # Ignores the exact file named .env
+.env.*          # Ignores .env.local, .env.prod, etc. (* is a wildcard)
+.venv/          # Trailing slash / tells Git to ignore the entire folder and everything inside it
+__pycache__/    # Ignores Python's compiled bytecode cache folders
+*.log           # Ignores any file ending in .log
+drafts/*.pdf    # Ignores PDFs specifically inside the drafts/ folder
